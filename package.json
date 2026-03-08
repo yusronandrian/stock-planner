@@ -1,0 +1,32 @@
+{
+  "name": "stokcerdas-umkm-planner",
+  "version": "1.0.0",
+  "description": "Smart stock planning app for UMKM food businesses with automatic forecasting",
+  "main": "src/stock-planner.jsx",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "keywords": [
+    "stock-planning",
+    "umkm",
+    "inventory",
+    "forecast",
+    "restaurant",
+    "food-business",
+    "ddd",
+    "react"
+  ],
+  "author": "YUSRON",
+  "license": "MIT",
+  "dependencies": {
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.0.0",
+    "vite": "^4.0.0"
+  }
+}
